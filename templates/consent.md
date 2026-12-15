@@ -112,6 +112,6 @@ Settle each of these with {community}, and write down the answer and the day:
 
 ## Check the current app
 
-Before using this template, check the app's current documentation for how registration works. When this template was written, the app issued the speaker number, recorded the three choices and the spoken consent, and asked for the number to be written on a paper consent form. It did not yet play the explanation itself.
+Before using this template, ask the app's developers how registration works now. When this template was written, the app issued the speaker number, recorded the three choices, could record spoken consent, and asked for the number to be written on a paper consent form. It did not yet play the explanation itself.
 
 **Decide:** how the explanation is played to each speaker until the app does.

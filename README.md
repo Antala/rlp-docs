@@ -16,7 +16,7 @@ None of this is legal advice. Check the legal parts with a lawyer in your own co
 
 The software repositories are not yet public, and will be linked here when they are. TODO: link rlp-app, rlp-backend and rlp-asr once they are public.
 
-Each language is a language pack, a data file, so the same software serves any community. A developer still adds the pack's font and pictures to the app and builds it. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: check its current documentation before you rely on a detail.
+Each language is a language pack, a data file, so the same software serves any community. A developer still adds the pack's font and pictures to the app and builds it. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: ask its developers to confirm a detail against its current documentation before you rely on it.
 
 ## Use the templates in this order
 

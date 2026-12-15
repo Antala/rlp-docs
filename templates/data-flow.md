@@ -2,7 +2,7 @@
 
 This template follows a recording of {language} from the phone to a trained speech model, and shows how a withdrawal reaches every copy. Copy it, replace each `{placeholder}`, and settle every **Decide:** line with the community.
 
-It describes the Refugee Language Project software as its documentation stood when this template was written. Check the current documentation of rlp-app, rlp-backend and rlp-asr before you rely on a detail.
+It describes the Refugee Language Project software as its documentation stood when this template was written. Ask the developers of rlp-app, rlp-backend and rlp-asr to confirm a detail against their current documentation before you rely on it.
 
 ## The path
 

@@ -57,8 +57,8 @@ The server keeps a log of every change, sign-in and sign-out, and of invitations
 | | | | | | |
 | | | | | | |
 
-When someone leaves a role, update the table the same day. TODO: check how the current backend removes an admin's access; its documentation did not describe a way when this template was written.
+When someone leaves a role, update the table the same day. TODO: confirm with rlp-backend's developers how an admin's access is removed; its documentation did not describe a way when this template was written.
 
 ## Check the current software
 
-This template matches the backend's documentation when it was written. Check its current "Dashboard" section before you rely on a detail.
+This template matches rlp-backend's documentation when it was written. Ask its developers to confirm a detail against the current dashboard before you rely on it.
