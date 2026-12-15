@@ -40,7 +40,7 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 
 **What stays on the phone:** a speaker who agreed to **phrasebook** alone, their recordings, their spoken consent and the checks they made. These are never uploaded.
 
-**An export by hand** is a zip file made on the phone. It holds the same speakers as an upload: those who agreed to training or sharing and have not withdrawn, with their recordings, spoken consent and each check whose checker and checked speaker both leave the phone, plus a withdrawal line for every speaker who has withdrawn. A phrasebook-only speaker's recordings are never in it; if they withdraw, their withdrawal line is. It is only for {data holder}. The phone deletes its copy as soon as it has been passed on.
+**An export by hand** is a zip file made on the phone. It holds the speakers who agreed to training or sharing and have not withdrawn, with their recordings, spoken consent and each check whose checker and checked speaker both leave the phone, plus a withdrawal line for every speaker who has withdrawn. A phrasebook-only speaker's recordings are never in it; if they withdraw, their withdrawal line is. It is only for {data holder}. The phone deletes its copy as soon as it has been passed on.
 
 **Decide:** whether exports by hand are used, who may make them, and how they reach {data holder}.
 
