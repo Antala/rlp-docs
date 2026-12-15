@@ -14,7 +14,7 @@ The app asks each speaker three separate questions. A speaker can say yes to any
 | **Training** | The recording may be used to teach a computer to understand {language}. Other speakers may listen to it and check it. |
 | **Share** | The recording may be shared outside {community}, on the terms of {data licence}. |
 
-A speaker who says yes only to **phrasebook** stays on the phone. Their recordings are never uploaded. They leave the phone only in an export that someone makes by hand and gives to {data holder}.
+A phrasebook-only speaker's recordings stay on the phone: they are never uploaded and never exported. If they withdraw, an export made by hand carries a line recording the withdrawal: their number, variety, the day they agreed and the version of the explanation they heard.
 
 **Decide:** whether exports by hand are used at all, and who may make them.
 
@@ -25,7 +25,7 @@ A speaker who says yes only to **phrasebook** stays on the phone. Their recordin
 3. **Confirm aloud.** If the community chooses, the speaker says their consent out loud, and the phone records it. This recording is kept under the speaker's number, never with a name.
 4. **Get a number.** The phone gives the speaker a random number, such as `spk-3fa29c`. The speaker keeps it, for example on a card or as a photo. They need it to change their mind or withdraw.
 
-**Decide:** whether spoken consent is recorded. The app can record it, but does not have to.
+**Decide:** whether spoken consent is recorded. When this template was written, the app required it, so leaving it out would need a change to the software.
 
 **Decide:** who records the explanation in {language}, and who checks that it says the same as the written version.
 
@@ -48,7 +48,7 @@ Translate this into {language}, have speakers check it, and record it. Keep ever
 > - Can your recordings be used to teach the computer?
 > - Can your recordings be shared outside {community}, on the terms of {data licence}?
 >
-> If you say yes only to the phrasebook, your recordings stay on this phone. [Decide: if exports by hand are used, say so here.]
+> If you say yes only to the phrasebook, your recordings stay on this phone.
 >
 > If you say yes to teaching the computer or to sharing, your recordings are sent, when the phone is online, to a computer run by {operator} for {data holder}. It is kept by {provider} in {region}. The computer learns from them at {training provider} in {training region}.
 >
@@ -66,13 +66,14 @@ Translate this into {language}, have speakers check it, and record it. Keep ever
 - the variety of {language} they speak;
 - their three choices;
 - the day they agreed, with no time of day;
+- the version of the explanation they heard;
 - their spoken consent, if it was recorded.
 
 The record holds no name, phone number, address, location or phone id. The number comes from a secure random source. It is never made from anything about the person.
 
-To show which explanation a speaker heard, keep a list of the explanation's versions and the day each was first used. The day the speaker agreed then shows which version they heard.
+The app stores the version of the explanation each speaker heard. Keep the text of each version and the day it was first used.
 
-**Decide:** whether to keep the day consent was given. It shows when the speaker agreed and which explanation they heard, but it is one more detail that could point to a person. When this template was written, the app always kept the day and the server required it, so leaving it out would need a change to the software.
+**Decide:** whether to keep the day consent was given. It shows when the speaker agreed, but it is one more detail that could point to a person. When this template was written, the app always kept the day and the server required it, so leaving it out would need a change to the software.
 
 ## Changing your mind
 
@@ -112,6 +113,6 @@ Settle each of these with {community}, and write down the answer and the day:
 
 ## Check the current app
 
-Before using this template, ask the app's developers how registration works now. When this template was written, the app issued the speaker number, recorded the three choices, could record spoken consent, and asked for the number to be written on a paper consent form. It did not yet play the explanation itself.
+Before using this template, ask the app's developers how registration works now. When this template was written, the app took consent on the phone: it showed the explanation and played it in the speaker's language where a recording exists, recorded the three choices and a spoken confirmation, and then showed the speaker their number to keep. It used no paper form.
 
-**Decide:** how the explanation is played to each speaker until the app does.
+**Decide:** how the explanation is given to a speaker whose variety has no recorded explanation yet.

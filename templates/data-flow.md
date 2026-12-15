@@ -33,14 +33,14 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 
 **What it uploads:** for each speaker who agreed to **training** or **share**:
 
-- the speaker's record: number, variety, choices and the day they agreed;
+- the speaker's record: number, variety, choices, the day they agreed and the version of the explanation they heard;
 - their recordings, with the text and English where there is any;
 - their spoken consent;
 - checks, where both the checker and the speaker checked agreed to **training** or **share**.
 
 **What stays on the phone:** a speaker who agreed to **phrasebook** alone, their recordings, their spoken consent and the checks they made. These are never uploaded.
 
-**An export by hand** is a zip file made on the phone. It holds every speaker who has not withdrawn, whatever they agreed to, including phrasebook-only speakers. It is only for {data holder}. The phone deletes its copy as soon as it has been passed on.
+**An export by hand** is a zip file made on the phone. It holds the speakers who agreed to training or sharing and have not withdrawn, with their recordings, spoken consent and each check whose checker and checked speaker both leave the phone, plus a withdrawal line for every speaker who has withdrawn. A phrasebook-only speaker's recordings are never in it; if they withdraw, their withdrawal line is. It is only for {data holder}. The phone deletes its copy as soon as it has been passed on.
 
 **Decide:** whether exports by hand are used, who may make them, and how they reach {data holder}.
 
@@ -55,7 +55,7 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 - audio, in storage at {provider} in {region};
 - the records of speakers, recordings and checks, in a database;
 - a backup of the database each day, kept for 30 days and then deleted. Backups hold records, not audio;
-- a note of each speaker who has withdrawn: their number, variety, the day they agreed and the day they withdrew, so they are never uploaded again;
+- a note of each speaker who has withdrawn: their number, variety, the day they agreed, the version of the explanation they heard and the day they withdrew, so they are never uploaded again;
 - a register of snapshots, and which speakers each holds;
 - an audit log of what each dashboard user did, by day.
 
@@ -98,7 +98,7 @@ A speaker can withdraw on the phone they were recorded on, or by asking the priv
 | Where the data is | What happens |
 |---|---|
 | The phone | Deleted at once: recordings, spoken consent, and every check they took part in. Any export file still on the phone is deleted too |
-| The server | Deleted at once when the withdrawal arrives: audio, spoken consent, recordings and checks. The server keeps a note of the number, variety, the day they agreed and the day they withdrew, so the speaker is never uploaded again |
+| The server | Deleted at once when the withdrawal arrives: audio, spoken consent, recordings and checks. The server keeps a note of the number, variety, the day they agreed, the explanation version and the day they withdrew, so the speaker is never uploaded again |
 | Backups | Gone within 30 days, as each backup ages out. If a backup is restored, the server applies every later withdrawal again before it answers anyone. Keep the server's storage in a bucket, not on the server's own disk, so the record of withdrawals survives losing the server |
 | Snapshots | Each snapshot taken before the withdrawal must be destroyed. The data steward marks each one destroyed on the dashboard |
 | Datasets | Rebuilt from a new snapshot into an empty folder, and the old dataset deleted |
