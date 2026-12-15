@@ -96,10 +96,10 @@ When the data moves from one holder to the next, for example from stage 1 to sta
    - keeps the data secure;
    - returns or deletes the data when the agreement ends;
    - binds the provider to the same terms.
-3. **Transfer the assets:** the provider account, the domain name and the backups. Change the key holders at the same time. Phones keep uploading to the same address if the domain name moves with the data.
+3. **Transfer the assets:** the provider account, the domain name and the backups. Change the key holders at the same time.
 4. **Tell speakers** through a new version of the consent explanation. Anyone who would rather not move withdraws in the usual way.
 
-The data moves as a snapshot in the app's export format. A new server can be set up from the backend's deployment guide.
+If the server itself must move, the backend's deployment guide says how. If the new holder will not run a server, the data is handed over as a snapshot in the app's export format. Whoever keeps a snapshot takes on the data holder's duties, including carrying out withdrawals.
 
 ## Setting up your own
 
