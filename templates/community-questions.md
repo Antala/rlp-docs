@@ -28,7 +28,7 @@ The app helps with simple things. It does not replace a professional interpreter
 - **Decide:** the wording of the consent explanation, in {language}, and who records and checks it.
 - **Decide:** whether consent is given on the phone only, or a paper form is offered as well, and if so what the explanation says about it.
 - **Decide:** whether each speaker also says their consent out loud, and the phone records it.
-- **Decide:** how the explanation is played to each speaker until the app can play it.
+- **Decide:** how the explanation is given to a speaker whose variety has no recorded explanation yet.
 - **Decide:** whether the day consent was given is kept.
 - **Decide:** how a speaker who has lost their number can withdraw.
 - **Decide:** whether exports made by hand on the phone are used, who may make them, and how they reach {data holder}.
@@ -108,7 +108,7 @@ The app has pictures to point at when words fail.
 | Consent wording, and who records and checks it | | | |
 | Paper form, and what the explanation says about it | | | |
 | Spoken consent recorded | | | |
-| How the explanation is played until the app does | | | |
+| How the explanation is given where no recording exists | | | |
 | Keep the day of consent | | | |
 | Withdrawal without a number | | | |
 | Exports by hand: used, by whom, and how they reach the data holder | | | |
