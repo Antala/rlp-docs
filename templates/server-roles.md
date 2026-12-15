@@ -6,7 +6,7 @@ This template records which role each person holds on the server's dashboard, an
 
 The server that phones upload to has a dashboard for the people who look after the data. It shows totals, never recordings. It never shows recording text, audio or a list of speakers. The only speaker numbers on it are those of speakers who have withdrawn.
 
-People sign in with a passkey on their phone or laptop. There are no passwords. Each person should set up a passkey on two devices, so that losing one does not lock them out.
+People sign in with a passkey on their phone or laptop. There are no passwords. Each person should set up a passkey on two devices, so that losing one does not lock them out. Each passkey takes its own invitation from the operator.
 
 Nobody can give themselves a role on the dashboard. Whoever runs the server invites each person, with their roles, from the server's command line. An invitation works once, within 24 hours.
 
@@ -17,7 +17,7 @@ Nobody can give themselves a role on the dashboard. Whoever runs the server invi
 | **operator** | The overview, with exact numbers. Joins phones with a QR code, makes a code for a phone to rejoin, renames and revokes phones, and sees each phone's uploads and the last day it was seen |
 | **data-steward** | The overview, with exact numbers. Follows each withdrawal to the end. Keeps the register of snapshots, and marks each one destroyed. Reads the audit log |
 | **privacy-officer** | The overview, with exact numbers. Withdraws a speaker by their number. Follows each withdrawal. Keeps the breach log. Reads the audit log |
-| **guardian** | The overview's totals only, rounded (below) |
+| **guardian** | The overview's totals only, rounded (below), when guardian is the person's only role |
 
 One person can hold several roles.
 
@@ -25,7 +25,7 @@ One person can hold several roles.
 
 ## What a guardian sees
 
-A guardian sees only these totals: speakers, speakers withdrawn, recordings, recordings with audio, hours, and checks. There is no breakdown by variety, by choice or by status, so nobody can work out a small group by subtracting one number from another.
+A person whose only role is guardian sees only these totals: speakers, speakers withdrawn, recordings, recordings with audio, hours, and checks. There is no breakdown by variety, by choice or by status, so nobody can work out a small group by subtracting one number from another.
 
 - Each total is rounded to the nearest 5.
 - A count from 1 to 4 shows as "fewer than 5". Zero shows as 0.
