@@ -68,7 +68,7 @@ The record holds no name, phone number, address, location or phone id. The numbe
 
 To show which explanation a speaker heard, keep a list of the explanation's versions and the day each was first used. The day the speaker agreed then shows which version they heard.
 
-**Decide:** whether to keep the day consent was given. It shows when the speaker agreed, but it is one more detail that could point to a person.
+**Decide:** whether to keep the day consent was given. It shows when the speaker agreed and which explanation they heard, but it is one more detail that could point to a person. When this template was written, the app always kept the day and the server required it, so leaving it out would need a change to the software.
 
 ## Changing your mind
 
