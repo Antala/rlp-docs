@@ -76,7 +76,7 @@ To show which explanation a speaker heard, keep a list of the explanation's vers
 - **On the phone:** on the phone they were recorded on, using their number.
 - **Through the privacy officer:** the speaker gives their number to {privacy contact}. The privacy officer withdraws that number on the server. The phone withdraws the speaker too, the next time it sends anything for that speaker.
 - A speaker who chose **phrasebook** alone exists only on the phone they were recorded on, so they withdraw there.
-- Withdrawing deletes the speaker's recordings, spoken consent and checks on the phone, and on the server at once. Backups age out within 30 days. Any snapshot or dataset that holds the speaker must be destroyed or rebuilt (see the data flow template).
+- Withdrawing deletes the speaker's recordings, spoken consent and checks on the phone, and on the server as soon as the withdrawal reaches it. Backups age out within 30 days. Any snapshot or dataset that holds the speaker must be destroyed or rebuilt (see the data flow template).
 
 **Decide:** how a speaker can withdraw if they have lost their number. Any check of identity must not create a list linking names to numbers unless the community agrees who keeps it.
 
