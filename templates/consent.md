@@ -14,7 +14,7 @@ The app asks each speaker three separate questions. A speaker can say yes to any
 | **Training** | The recording may be used to teach a computer to understand {language}. Other speakers may listen to it and check it. |
 | **Share** | The recording may be shared outside {community}, on the terms of {data licence}. |
 
-A speaker who says yes only to **phrasebook** stays on the phone. Their recordings are never uploaded and never exported. If they withdraw, an export made by hand carries a line recording the withdrawal: their number, variety, the day they agreed and the version of the explanation they heard.
+A phrasebook-only speaker's recordings stay on the phone: they are never uploaded and never exported. If they withdraw, an export made by hand carries a line recording the withdrawal: their number, variety, the day they agreed and the version of the explanation they heard.
 
 **Decide:** whether exports by hand are used at all, and who may make them.
 
