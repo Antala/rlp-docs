@@ -19,7 +19,7 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 
 ## On the phone
 
-- Recordings are short: at most 30 seconds, one voice, 16 kHz.
+- Recordings are short: at most 30 seconds, one channel, 16 kHz.
 - Each recording belongs to a speaker, known only by a random number such as `spk-3fa29c`.
 - The phone stores no names, phone numbers, locations or phone ids. Dates are days only, with no time of day.
 - Recordings are left out of the phone's own backups to Google or iCloud.
@@ -55,6 +55,7 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 - audio, in storage at {provider} in {region};
 - the records of speakers, recordings and checks, in a database;
 - a backup of the database each day, kept for 30 days and then deleted. Backups hold records, not audio;
+- a note of each speaker who has withdrawn: their number, variety, the day they agreed and the day they withdrew, so they are never uploaded again;
 - a register of snapshots, and which speakers each holds;
 - an audit log of what each dashboard user did, by day.
 
@@ -62,9 +63,16 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 
 - names, phone numbers, addresses or locations;
 - a phone's hardware id. Each phone gets an id from the server when it joins;
-- the time of day of a recording, an upload or a dashboard action. Records carry days only;
 - the internet address or browser details of anyone who connects;
 - which pages were asked for.
+
+**Times of day.** Records about speakers, recordings, checks and dashboard actions carry days only. A time is kept in only these places:
+
+- the logs. The server logs each failed request by its route, its status and how long it took, and a few fixed lines such as a failed backup. It writes no time, but the system that runs it adds one to each line. Its log is kept in at most two files of 1 MB, so old lines are overwritten. The web server in front of it writes no log of requests;
+- dashboard sign-ins. A sign-in ends after 8 hours without use, so the server keeps when each was last used until it ends;
+- dashboard invitations and phone join codes, which keep the time they expire until they are used or expire.
+
+None of these names a speaker, an internet address or a page.
 
 **A phone can only upload.** Its access cannot list or download anything from the server.
 
@@ -97,7 +105,7 @@ A speaker can withdraw on the phone they were recorded on, or by asking the priv
 | Exports by hand | Whoever holds one must delete it, or remove the speaker from it |
 | Trained models | **Decide** (below) |
 
-A withdrawal made on the phone reaches the server the next time the phone is online. A withdrawal made by the privacy officer reaches the phone the next time the phone sends something for that speaker.
+A withdrawal made on the phone reaches the server the next time the phone is online. A withdrawal made by the privacy officer reaches a phone only when that phone next sends something for that speaker, which may be never. The privacy officer should also withdraw the number on each phone they know the speaker was recorded on.
 
 **Decide:** what happens to a model already trained on a speaker who later withdraws. Removing one voice from a trained model is not practical. The options are to retrain without them at the next release, or to retrain at once. A model already given out cannot be recalled.
 
