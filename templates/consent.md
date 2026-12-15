@@ -14,7 +14,7 @@ The app asks each speaker three separate questions. A speaker can say yes to any
 | **Training** | The recording may be used to teach a computer to understand {language}. Other speakers may listen to it and check it. |
 | **Share** | The recording may be shared outside {community}, on the terms of {data licence}. |
 
-A speaker who says yes only to **phrasebook** stays on the phone. Their recordings are never uploaded. They leave the phone only in an export that someone makes by hand and gives to {data holder}.
+A speaker who says yes only to **phrasebook** stays on the phone. Their recordings are never uploaded and never exported: they do not leave the phone.
 
 **Decide:** whether exports by hand are used at all, and who may make them.
 
@@ -48,7 +48,7 @@ Translate this into {language}, have speakers check it, and record it. Keep ever
 > - Can your recordings be used to teach the computer?
 > - Can your recordings be shared outside {community}, on the terms of {data licence}?
 >
-> If you say yes only to the phrasebook, your recordings stay on this phone. [Decide: if exports by hand are used, say so here.]
+> If you say yes only to the phrasebook, your recordings stay on this phone.
 >
 > If you say yes to teaching the computer or to sharing, your recordings are sent, when the phone is online, to a computer run by {operator} for {data holder}. It is kept by {provider} in {region}. The computer learns from them at {training provider} in {training region}.
 >
@@ -112,6 +112,6 @@ Settle each of these with {community}, and write down the answer and the day:
 
 ## Check the current app
 
-Before using this template, ask the app's developers how registration works now. When this template was written, the app issued the speaker number, recorded the three choices, could record spoken consent, and asked for the number to be written on a paper consent form. It did not yet play the explanation itself.
+Before using this template, ask the app's developers how registration works now. When this template was written, the app took consent on the phone: it showed the explanation and played it in the speaker's language where a recording exists, recorded the three choices and a spoken confirmation, and then showed the speaker their number to keep. It used no paper form.
 
 **Decide:** how the explanation is played to each speaker until the app does.
