@@ -14,7 +14,7 @@ None of this is legal advice. Check the legal parts with a lawyer in your own co
 | [rlp-backend](https://github.com/Antala/rlp-backend) | The server that phones upload to. It checks consent, carries out withdrawals, takes snapshots of the data for training, and has a dashboard for the people who look after the data. |
 | [rlp-asr](https://github.com/Antala/rlp-asr) | Tools that turn the data into a training dataset, keeping only recordings the speaker allowed for training, and measure how well a speech model works. |
 
-Each language is a language pack, a data file, so the same software serves any community. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: check its current documentation before you rely on a detail.
+Each language is a language pack, a data file, so the same software serves any community. A developer still adds the pack's font and pictures to the app and builds it. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: check its current documentation before you rely on a detail.
 
 ## Use the templates in this order
 

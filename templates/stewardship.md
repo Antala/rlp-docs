@@ -58,7 +58,7 @@ A small community can give one person several roles, with two exceptions:
 | Role | Who | What they do |
 |---|---|---|
 | **Trustees** | People from {community}, or with a veto held by {community} | Decide the purpose, the data licence, who may use the data, and each model release |
-| **Community guardians** | Respected members of {community}; in a small community they can be the trustees | Advise on cultural and safety questions, and can veto a use. On the server dashboard they see rounded totals only |
+| **Community guardians** | Respected members of {community}; in a small community they can be the trustees | Advise on cultural and safety questions, and can veto a use. On the server dashboard, a guardian with no other role sees rounded totals only |
 | **Privacy officer** | One named person; may be outside the trust | Answers requests from speakers, withdraws a speaker when asked, assesses breaches and reports them |
 | **Data steward** | One trusted person | Keeps the register of snapshots, datasets and releases, and checks that every withdrawal is carried out, including destroying old snapshots |
 | **Operator** | {operator} | Runs the server, the deployments and the training, on the written instructions of {data holder}. Uses the data for nothing of its own. Joins and revokes phones |
@@ -82,7 +82,7 @@ Name a data steward and the community guardians from the start, even in stage 1.
 | Give anyone outside {data holder} access to data | **Decide:** who, with whose advice. Only data from speakers who agreed to **share** can ever be given |
 | Carry out a withdrawal | Nobody decides: it is automatic on the phone and the server. The data steward checks that snapshots and datasets are destroyed too |
 | Change the provider or region | **Decide:** who, and how speakers are told |
-| Report a breach | The privacy officer, told at once by the operator |
+| Report a breach | **Decide:** who reports it. For example the privacy officer, told at once by the operator |
 
 ## Moving to a new holder
 
@@ -106,9 +106,9 @@ If the server itself must move, the backend's deployment guide says how. If the 
 1. **Agree the purpose** and who fills each role.
 2. **Set up the legal body** and register it, if it is to be a charity.
 3. **Adopt a data licence.** Read examples written for community data, such as the CARE principles for Indigenous data governance and the Kaitiakitanga Licence, and ask their authors before you base yours on them.
-4. **Choose a provider and region** (see provider-selection.md).
-5. **Write a language pack** for {language}: the language, the script, the font, and the phrases. The pack is a data file; no code changes.
+4. **Choose a provider and region** (see [provider-selection.md](provider-selection.md)).
+5. **Write a language pack** for {language}: the language, the script, the font, and the phrases. The pack is a data file, but a developer must add its font and pictures to the app and build the app.
 6. **Deploy the server** by following the backend's deployment guide.
-7. **Invite the dashboard roles** (see server-roles.md).
+7. **Invite the dashboard roles** (see [server-roles.md](server-roles.md)).
 
 - TODO: add a template trust deed and a template operating agreement once a community has used them and agreed to share them.
