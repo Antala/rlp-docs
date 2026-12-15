@@ -22,8 +22,10 @@ A speaker who says yes only to **phrasebook** stays on the phone. Their recordin
 
 1. **Explain.** The speaker hears the explanation below, in {language}, and can see it written in {script}. Nobody needs to read to take part.
 2. **Choose.** The speaker answers yes or no to each of the three choices.
-3. **Confirm aloud.** The speaker says their consent out loud, and the phone records it. This recording is kept under the speaker's number, never with a name.
+3. **Confirm aloud.** If the community chooses, the speaker says their consent out loud, and the phone records it. This recording is kept under the speaker's number, never with a name.
 4. **Get a number.** The phone gives the speaker a random number, such as `spk-3fa29c`. The speaker keeps it, for example on a card or as a photo. They need it to change their mind or withdraw.
+
+**Decide:** whether spoken consent is recorded. The app can record it, but does not have to.
 
 **Decide:** who records the explanation in {language}, and who checks that it says the same as the written version.
 
@@ -37,7 +39,9 @@ Translate this into {language}, have speakers check it, and record it. Keep ever
 >
 > You do not have to take part. If you say no, nothing changes for you.
 >
-> We do not write down your name, your phone number or where you live. You get a number instead. Keep it safe.
+> We do not write down your name, your phone number or where you live with your recordings. You get a number instead. Keep it safe.
+>
+> [Decide: if a paper form is used, say here that it has your name and your number, who keeps it, and where.]
 >
 > You choose three things, each yes or no:
 > - Can other people hear your recordings in the app?
@@ -50,11 +54,11 @@ Translate this into {language}, have speakers check it, and record it. Keep ever
 >
 > {data holder} looks after your recordings now. [Decide: say here whether, and to whom, this is planned to pass later, for example to {trust}.]
 >
-> You can change your mind at any time. Bring your number, or tell {privacy contact}. Your recordings are then deleted everywhere {data holder} keeps them. Copies in backups are gone within 30 days.
+> You can change your mind at any time. Bring your number to this phone, or tell {privacy contact}. If you said yes only to the phrasebook, your recordings are only on this phone, so you change your mind here. Your recordings are then deleted everywhere {data holder} keeps them. Copies in backups are gone within 30 days.
 >
 > [Decide: say here what happens to a computer model that has already learned from your voice. See "Decisions" below.]
 >
-> If you agree, please say so out loud now.
+> [Decide: if spoken consent is recorded, end with:] If you agree, please say so out loud now.
 
 ## What is kept with each speaker
 
@@ -74,7 +78,7 @@ To show which explanation a speaker heard, keep a list of the explanation's vers
 
 - A speaker can change their choices or withdraw at any time.
 - **On the phone:** on the phone they were recorded on, using their number.
-- **Through the privacy officer:** the speaker gives their number to {privacy contact}. The privacy officer withdraws that number on the server. The phone withdraws the speaker too, the next time it sends anything for that speaker.
+- **Through the privacy officer:** the speaker gives their number to {privacy contact}. The privacy officer withdraws that number on the server. A phone withdraws the speaker only when it next sends something for that speaker, which may be never, so the privacy officer also withdraws the number on each phone they know the speaker was recorded on.
 - A speaker who chose **phrasebook** alone exists only on the phone they were recorded on, so they withdraw there.
 - Withdrawing deletes the speaker's recordings, spoken consent and checks on the phone, and on the server as soon as the withdrawal reaches it. Backups age out within 30 days. Any snapshot or dataset that holds the speaker must be destroyed or rebuilt (see the data flow template).
 
@@ -98,7 +102,8 @@ To show which explanation a speaker heard, keep a list of the explanation's vers
 Settle each of these with {community}, and write down the answer and the day:
 
 - **Decide:** the wording of the explanation in {language}, and who checks it.
-- **Decide:** whether a paper form is offered as well.
+- **Decide:** whether a paper form is offered as well, and if so what the explanation says about it.
+- **Decide:** whether spoken consent is recorded.
 - **Decide:** the data holder, the provider and region, and the training provider and region that the explanation names.
 - **Decide:** {data licence}, which the **share** choice refers to.
 - **Decide:** whether the day of consent is kept.
