@@ -11,7 +11,7 @@ The choice is not final until {community} agrees where its data is held. The pro
 At the scale of one community:
 
 - **Storage:** storage for audio that works like Amazon S3 ("S3-compatible"), from a few gigabytes to tens of gigabytes.
-- **A server:** one small server that is always on, for the upload service and the dashboard. The backend's deployment guide gives the size.
+- **A server:** one small server that is always on, for the upload service and the dashboard. When this template was written, 1 CPU, 2 GB of memory and 20 GB of disk was enough to start.
 - **Training:** a graphics processor (GPU), rented by the hour for a few hours at a time, started and stopped from code.
 
 Storage and the server can be at one provider and training at another. If they are, both are named to speakers.
@@ -63,7 +63,7 @@ Copy this table, add a row for each provider you consider, and cite the page eac
 - Confirm every price and every policy on the provider's live pages.
 - Ask each provider on the short list, in writing, for its policy on requests from police and governments, and how long it keeps logs.
 - Ask a lawyer whether any foreign law can reach a provider with a parent, subsidiary or data centre abroad.
-- Check that the backend's deployment guide covers the way you will run it on that provider.
+- Check that the server can run on that provider in a way rlp-backend supports. When this template was written, those were Docker on one ordinary server, or a standard Kubernetes cluster, each with an S3-compatible bucket.
 - Put the short list to {community}: where the data would be held, and why.
 
 ## Decision

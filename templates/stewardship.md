@@ -99,7 +99,7 @@ When the data moves from one holder to the next, for example from stage 1 to sta
 3. **Transfer the assets:** the provider account, the domain name and the backups. Change the key holders at the same time.
 4. **Tell speakers** through a new version of the consent explanation. Anyone who would rather not move withdraws in the usual way.
 
-If the server itself must move, the backend's deployment guide says how. If the new holder will not run a server, the data is handed over as a snapshot in the app's export format. Whoever keeps a snapshot takes on the data holder's duties, including carrying out withdrawals.
+If the server itself must move, the operator sets up the new server with the same storage bucket, stops the old one, takes a backup of its database and restores it on the new one. If the new holder will not run a server, the data is handed over as a snapshot in the app's export format. Whoever keeps a snapshot takes on the data holder's duties, including carrying out withdrawals.
 
 ## Setting up your own
 
@@ -108,7 +108,7 @@ If the server itself must move, the backend's deployment guide says how. If the 
 3. **Adopt a data licence.** Read examples written for community data, such as the CARE principles for Indigenous data governance and the Kaitiakitanga Licence, and ask their authors before you base yours on them.
 4. **Choose a provider and region** (see [provider-selection.md](provider-selection.md)).
 5. **Write a language pack** for {language}: the language, the script, the font, and the phrases. The pack is a data file, but a developer must add its font and pictures to the app and build the app.
-6. **Deploy the server** by following the backend's deployment guide.
+6. **Deploy the server.** The operator needs a domain name, a small server, an S3-compatible bucket with versioning off, and two people with passkeys to be the first dashboard users.
 7. **Invite the dashboard roles** (see [server-roles.md](server-roles.md)).
 
 - TODO: add a template trust deed and a template operating agreement once a community has used them and agreed to share them.
