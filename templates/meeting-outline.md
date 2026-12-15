@@ -39,7 +39,7 @@ For community leaders, and any organisation that supports {community}, before th
 3. **What phones can do today.** Which apps understand {language}, and which do not.
 4. **The idea.** A phrasebook that helps now, and recordings that teach the phone over time. Many different voices are needed.
 5. **Your voice, your choice.** You can say no. You can stop at any time, and your recordings are deleted. No names, only a number. The community helps decide how the recordings are used.
-6. **Saying yes, on the phone.** The phone explains in {language}. You choose yes or no for the phrasebook, for training and for sharing. You say your yes out loud. You get a number to keep. Ask whether this feels safe and clear, and what people would change.
+6. **Saying yes, on the phone.** The explanation is given in {language}: by someone who speaks it, until the app can play it (see the **Decide:** at the end of the consent template). You choose yes or no for the phrasebook, for training and for sharing. If the community chooses, you also say your yes out loud. You get a number to keep. Ask whether this feels safe and clear, and what people would change.
 7. **Who looks after the recordings.** {data holder} holds them, kept by {provider} in {region}, and any plan to pass them to {trust}. Ask who in the community could help look after them, and ask them to say so privately.
 8. **Decisions.** Language and variety, script, the situations that matter most, and who decides how recordings are used. Take time on each.
 9. **More questions.** Counts and badges for recording, and which symbols to use or avoid. Pictures of local places and foods.
@@ -65,7 +65,7 @@ For the note-taker. Write answers as the group gives them. Do not write the name
 - the number of people attending;
 - the languages spoken in the room;
 - whether an interpreter was present;
-- for each question in sections 6 to 11 above: the question, and the answers and notes;
+- for each question in sections 6 to 11 of the community meeting: the question, and the answers and notes;
 - the decisions, using the table in the community questions template;
 - the number of people who offered to be guardians, data steward or volunteers, as a number only;
 - the next meeting.
