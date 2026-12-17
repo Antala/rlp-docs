@@ -43,7 +43,7 @@ The Withdrawals page shows each withdrawal's progress:
 
 ## The audit log
 
-The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, phone joins and withdrawals made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
+The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, admin removals, role changes, phone joins, withdrawals and restores made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
 
 ## Who holds which role
 
