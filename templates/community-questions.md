@@ -31,6 +31,7 @@ The app helps with simple things. It does not replace a professional interpreter
 - **Decide:** how the explanation is given to a speaker whose variety has no recorded explanation yet.
 - **Decide:** whether the day consent was given is kept.
 - **Decide:** how a speaker who has lost their number can withdraw.
+- **Decide:** who may publish a new version of the language pack. The pack carries the consent explanation, so a new version can change what speakers are told.
 - **Decide:** whether exports made by hand on the phone are used, who may make them, and how they reach {data holder}.
 - Questions to ask: Does this feel safe and clear? What would make people comfortable recording their voice? Are there worries about a voice being recognised by someone it could harm?
 
@@ -111,6 +112,7 @@ The app has pictures to point at when words fail.
 | How the explanation is given where no recording exists | | | |
 | Keep the day of consent | | | |
 | Withdrawal without a number | | | |
+| Who publishes a new language pack | | | |
 | Exports by hand: used, by whom, and how they reach the data holder | | | |
 | Data licence | | | |
 | Sharing trained models, and on what terms | | | |

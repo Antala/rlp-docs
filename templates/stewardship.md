@@ -82,6 +82,7 @@ Name a data steward and the community guardians from the start, even in stage 1.
 | Give anyone outside {data holder} access to data | **Decide:** who, with whose advice. Only data from speakers who agreed to **share** can ever be given |
 | Carry out a withdrawal | Nobody decides: it is automatic on the phone and the server. The data steward checks that snapshots and datasets are destroyed too |
 | Change the provider or region | **Decide:** who, and how speakers are told |
+| Publish a new version of the language pack | **Decide:** who. A new version can change the consent explanation speakers hear |
 | Report a breach | **Decide:** who reports it. For example the privacy officer, told at once by the operator |
 
 ## Moving to a new holder
@@ -107,8 +108,9 @@ If the server itself must move, the operator sets up the new server with the sam
 2. **Set up the legal body** and register it, if it is to be a charity.
 3. **Adopt a data licence.** Read examples written for community data, such as the CARE principles for Indigenous data governance and the Kaitiakitanga Licence, and ask their authors before you base yours on them.
 4. **Choose a provider and region** (see [provider-selection.md](provider-selection.md)).
-5. **Write a language pack** for {language}: the language, the script, the font, and the phrases. The pack is a data file, but a developer must add its font and pictures to the app and build the app.
+5. **Write a language pack** for {language}: the language, the script, the font, the phrases and the consent explanation (see [language-pack.md](language-pack.md)). The pack is data, and needs no developer.
 6. **Deploy the server.** The operator needs a domain name, a small server, an S3-compatible bucket with versioning off, and two people with passkeys to be the first dashboard users.
 7. **Invite the dashboard roles** (see [server-roles.md](server-roles.md)).
+8. **Publish the language pack** on the dashboard, so that phones joining the server can add it.
 
 - TODO: add a template trust deed and a template operating agreement once a community has used them and agreed to share them.
