@@ -70,9 +70,9 @@ phone  ──upload──▶  server  ──snapshot──▶  dataset  ──�
 
 - the logs. The server logs each failed request by its route, its status and how long it took, and a few fixed lines such as a failed backup. It writes no time, but the system that runs it adds one to each line. Its log is kept in at most two files of 1 MB, so old lines are overwritten. The web server in front of it writes no log of requests;
 - dashboard sign-ins. A sign-in ends after 8 hours without use, so the server keeps when each was last used until it ends. It keeps this in memory only, never on disk or in a backup, so a restart signs everyone out;
-- phone join codes, which keep the time they expire until they are used or expire. Dashboard invitations keep only the day they were made.
+- phone join codes, which keep the time they expire until they are used or expire.
 
-None of these names a speaker, an internet address or a page.
+None of these names a speaker, an internet address or a page. Dashboard invitations keep only the day they were made.
 
 **A phone can only upload.** Its access cannot list or download anything from the server.
 
