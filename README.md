@@ -14,7 +14,7 @@ None of this is legal advice. Check the legal parts with a lawyer in your own co
 | [rlp-backend](https://github.com/Antala/rlp-backend) | The server that phones upload to. It checks consent, carries out withdrawals, takes snapshots of the data for training, and has a dashboard for the people who look after the data. |
 | [rlp-asr](https://github.com/Antala/rlp-asr) | Tools that turn the data into a training dataset, keeping only recordings the speaker allowed for training, measure how well a speech model works, improve a model with the dataset, and prepare it for phones once a person approves it. |
 
-Each language is a language pack, a data file, so the same software serves any community. A developer still adds the pack's font and pictures to the app and builds it. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: ask its developers to confirm a detail against its current documentation before you rely on it.
+Each language is a language pack: a data file with its own font, pictures and consent recordings, which phones download from the community's server or another web address. The same app serves any community, and adding a language needs no developer. Where a template describes what the software does, it was checked against the software's own documentation when it was written. The software changes: ask its developers to confirm a detail against its current documentation before you rely on it.
 
 ## Use the templates in this order
 
@@ -25,6 +25,7 @@ Each language is a language pack, a data file, so the same software serves any c
 5. [server-roles.md](templates/server-roles.md): which dashboard role each person holds, and what each can see.
 6. [data-flow.md](templates/data-flow.md): where the data goes, from the phone to a trained model, and how a withdrawal reaches every copy.
 7. [provider-selection.md](templates/provider-selection.md): how to choose the company that stores the data and trains the models.
+8. [language-pack.md](templates/language-pack.md): how to write the language pack phones download, check it and publish it, starting from the [starter pack](templates/language-pack-starter/pack.json).
 
 Nothing is recorded until the community has made the decisions in step 1 and agreed them in writing.
 

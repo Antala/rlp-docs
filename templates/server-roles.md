@@ -16,7 +16,7 @@ Nobody can give themselves a role on the dashboard. Whoever runs the server invi
 |---|---|
 | **operator** | The overview, with exact numbers. Joins phones with a QR code, makes a code for a phone to rejoin, renames and revokes phones, and sees each phone's uploads and the last day it was seen |
 | **data-steward** | The overview, with exact numbers. Follows each withdrawal to the end. Keeps the register of snapshots, and marks each one destroyed. Reads the audit log |
-| **privacy-officer** | The overview, with exact numbers. Withdraws a speaker by their number. Follows each withdrawal. Keeps the breach log. Reads the audit log |
+| **privacy-officer** | The overview, with exact numbers. Withdraws a speaker by their number. Follows each withdrawal. Keeps the breach log. Reads the audit log. Publishes the language pack, which carries the consent explanation speakers hear |
 | **guardian** | The overview's totals only, rounded (below), when guardian is the person's only role |
 
 One person can hold several roles.
@@ -41,9 +41,15 @@ The Withdrawals page shows each withdrawal's progress:
 - **snapshots:** each snapshot taken before the withdrawal is done once the data steward marks it destroyed;
 - **backups:** done 30 days after the day of the withdrawal, when the last backup holding the speaker is deleted.
 
+## The language pack
+
+The server publishes one language pack, which phones download with no sign-in when they add the language (see [language-pack.md](language-pack.md)). The privacy officer uploads it on the Language pack page, because it carries the consent explanation. The server checks it first, and keeps the pack it published before if anything is wrong.
+
+**Decide:** who may publish a new version of the pack.
+
 ## The audit log
 
-The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, admin removals, role changes, phone joins, withdrawals and restores made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
+The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, admin removals, role changes, phone joins, language pack uploads, published or refused, withdrawals and restores made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
 
 ## Who holds which role
 
