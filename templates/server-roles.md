@@ -43,7 +43,7 @@ The Withdrawals page shows each withdrawal's progress:
 
 ## The audit log
 
-The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, phone joins and withdrawals made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
+The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, admin removals, role changes, phone joins, withdrawals and restores made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
 
 ## Who holds which role
 
@@ -57,7 +57,7 @@ The server keeps a log of every change, sign-in and sign-out, and of invitations
 | | | | | | |
 | | | | | | |
 
-When someone leaves a role, update the table the same day. TODO: confirm with rlp-backend's developers how an admin's access is removed; its documentation did not describe a way when this template was written.
+When someone leaves a role, update the table the same day. The operator removes their access on the server with `admin remove --id N`, which deletes their passkeys and ends their sessions, and changes someone's roles with `admin roles --id N --role ROLES`; `admin list` shows each admin's number. Neither leaves a role with no admin unless told to.
 
 ## Check the current software
 
