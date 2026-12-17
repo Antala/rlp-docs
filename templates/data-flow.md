@@ -99,7 +99,7 @@ A speaker can withdraw on the phone they were recorded on, or by asking the priv
 |---|---|
 | The phone | Deleted at once: recordings, spoken consent, and every check they took part in. Any export file still on the phone is deleted too |
 | The server | Deleted at once when the withdrawal arrives: audio, spoken consent, recordings and checks. The server keeps a note of the number, variety, the day they agreed, the explanation version and the day they withdrew, so the speaker is never uploaded again |
-| Backups | Gone within 30 days, as each backup ages out. If a backup is restored, the server applies every later withdrawal again before it answers anyone. Keep the server's storage in a bucket, not on the server's own disk, so the record of withdrawals survives losing the server |
+| Backups | Gone within 30 days, as each backup ages out. If a backup is restored, the server applies every later withdrawal again before it answers anyone. Phones then send again what the restore lost, and the withdrawals of speakers they had sent. Keep the server's storage in a bucket, not on the server's own disk, so the record of withdrawals survives losing the server |
 | Snapshots | Each snapshot taken before the withdrawal must be destroyed. The data steward marks each one destroyed on the dashboard |
 | Datasets | Rebuilt from a new snapshot into an empty folder, and the old dataset deleted |
 | Exports by hand | Whoever holds one must delete it, or remove the speaker from it |
