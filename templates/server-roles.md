@@ -57,7 +57,7 @@ The server keeps a log of every change, sign-in and sign-out, and of invitations
 | | | | | | |
 | | | | | | |
 
-When someone leaves a role, update the table the same day. TODO: confirm with rlp-backend's developers how an admin's access is removed; its documentation did not describe a way when this template was written.
+When someone leaves a role, update the table the same day. The operator removes their access on the server with `admin remove --id N`, which deletes their passkeys and ends their sessions, and changes someone's roles with `admin roles --id N --role ROLES`; `admin list` shows each admin's number. Neither leaves a role with no admin unless told to.
 
 ## Check the current software
 
