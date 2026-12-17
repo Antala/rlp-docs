@@ -6,9 +6,9 @@ This template records which role each person holds on the server's dashboard, an
 
 The server that phones upload to has a dashboard for the people who look after the data. It shows totals, never recordings. It never shows recording text, audio or a list of speakers. The only speaker numbers on it are those of speakers who have withdrawn.
 
-People sign in with a passkey on their phone or laptop. There are no passwords. Each person should set up a passkey on two devices, so that losing one does not lock them out. Each passkey takes its own invitation from the operator.
+People sign in with a passkey on their phone or laptop. There are no passwords. Each person should set up a passkey on two devices, so that losing one does not lock them out. Once signed in, each person adds their second passkey from the dashboard.
 
-Nobody can give themselves a role on the dashboard. Whoever runs the server invites each person, with their roles, from the server's command line. An invitation works once, within 24 hours.
+Nobody can give themselves a role on the dashboard. Whoever runs the server invites each person, with their roles, from the server's command line. An invitation works once, until the end of the day after it was made (UTC), and the operator can revoke one that has not been used.
 
 ## The four roles
 
@@ -43,7 +43,7 @@ The Withdrawals page shows each withdrawal's progress:
 
 ## The audit log
 
-The server keeps a log of every change, sign-in and sign-out, and of invitations, phone joins and withdrawals made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
+The server keeps a log of every change, sign-in and sign-out, and of invitations, revoked invitations, phone joins and withdrawals made from the command line. Each entry records the day, the person, the action and what it acted on. It records no address and no time of day. Nobody can change or delete it.
 
 ## Who holds which role
 
