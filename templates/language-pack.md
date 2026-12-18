@@ -1,6 +1,6 @@
 # A language pack for {language}
 
-The app knows nothing about any language until a phone adds a language pack. A pack is a file, `pack.json`, and the files it names: fonts, pictures and recordings of the consent explanation. It holds the phrases, the scripts, the consent explanation and the speech models for one language. A phone downloads it once from a web address and then works offline.
+The app knows nothing about any language until a phone adds a language pack. A pack is a file, `pack.json`, and the files it names: fonts, pictures and recordings of the consent explanation. It holds the phrases, the scripts, the consent explanation and the speech models for one language. A phone downloads it from a web address when it adds the language, and then works offline, though it may later download a new version of it.
 
 This template describes the pack format, how to check a pack and how to publish it. Start from the starter pack in [language-pack-starter](language-pack-starter/pack.json): it has the app's phrases in English, with the text left empty, and pictures from the app's own library. Settle every **Decide:** line with {community} first: the pack carries what speakers are told, so nobody is recorded with it until the community has agreed it.
 
