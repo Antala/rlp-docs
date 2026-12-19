@@ -33,6 +33,7 @@ The app helps with simple things. It does not replace a professional interpreter
 - **Decide:** how a speaker who has lost their number can withdraw.
 - **Decide:** who may publish a new version of the language pack. The pack carries the consent explanation, so a new version can change what speakers are told.
 - **Decide:** whether exports made by hand on the phone are used, who may make them, and how they reach {data holder}.
+- **Decide:** whether children are recorded, and if so who agrees for them as well as the child, and which of the three choices a child may make.
 - Questions to ask: Does this feel safe and clear? What would make people comfortable recording their voice? Are there worries about a voice being recognised by someone it could harm?
 
 See the consent template.
