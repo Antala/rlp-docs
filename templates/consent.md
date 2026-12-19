@@ -89,14 +89,14 @@ The app stores the version of the explanation each speaker heard. Keep the text 
 
 ## Children
 
-The app does not ask anyone's age. Whether children are recorded, and on whose agreement, is for {community} to decide here and to say in the explanation. Only phones joined to a server upload anything, and {data holder} joins phones only to its own server. Neither the app nor the server knows a speaker's age, so this is a decision for the people who register speakers.
+The app does not ask anyone's age. Whether children are recorded, and on whose agreement, is for {community} to decide here and to say in the explanation. Only phones joined to a server upload anything, and {data holder} joins phones only to its own server. Neither the app nor the server knows a speaker's age, so it falls to the people who register speakers to carry the decision out.
 
 Privacy law treats collecting from children with particular care. Check {privacy law}, and any guidance from {regulator}, before recording a child. Laws differ between countries, and some set no fixed age. Instead they ask whether the person can understand what they are agreeing to. New Zealand's Office of the Privacy Commissioner is one example. It says that collecting from children must be fair to them, and that it may not be fair to collect from a child the same way as from an adult. In one example in its guidance, a speech therapist records a child only after both the child and their parents have agreed, and the child is told in a way they understand.
 
 If children are recorded:
 
 - **Both agree.** A parent or guardian agrees, and so does the child. If the child says no, they are not recorded, whatever the parent says.
-- **The child understands.** The explanation is given to the child in words they understand, not only to the adult. Take time to ask them what they think it means. A language pack carries one explanation for each language, so the app cannot play a separate version for children; a person explains it to the child.
+- **The child understands.** The explanation is given to the child in words they understand, not only to the adult. Take time to ask them what they think it means. When this template was written, a language pack carried one explanation for each language, so the app could not play a separate version for children; a person explains it to the child.
 - **The child's interests come first.** Do not record a child for an adult's sake if it is not good for the child.
 - **A model cannot forget.** Say plainly that a computer that has already learned from a child's voice cannot unlearn it. Only training it again without them removes their voice, and a model already given out cannot be recalled (see "Decisions").
 
