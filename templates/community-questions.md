@@ -96,7 +96,7 @@ The app has pictures to point at when words fail.
 
 ## Volunteers
 
-- **Decide:** who records phrases, and who checks other people's recordings and corrects their text.
+- **Decide:** who registers speakers, who records phrases, and who checks other people's recordings and corrects their text.
 
 ## Record of decisions
 
